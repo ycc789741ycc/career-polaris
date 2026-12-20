@@ -12,7 +12,7 @@ import json
 from typing import Any, get_args
 
 from pydantic import BaseModel, ValidationError
-from pydantic_core import ErrorType
+from pydantic_core.core_schema import ErrorType
 
 _ERROR_TYPES = frozenset(get_args(ErrorType))
 _MAX_ERRORS = 8

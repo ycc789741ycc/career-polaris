@@ -734,9 +734,7 @@ def _parse[TOut: BaseModel](text: str, schema: type[TOut]) -> TOut:
     try:
         payload = json.loads(candidate)
     except ValueError:
-        raise OutputInvalidError(
-            "model output was not JSON", category="json_parse"
-        ) from None
+        raise OutputInvalidError("model output was not JSON", category="json_parse") from None
 
     try:
         return schema.model_validate(payload)
