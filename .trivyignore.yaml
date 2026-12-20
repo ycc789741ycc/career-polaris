@@ -11,4 +11,16 @@
 #       paths: ["usr/lib/x86_64-linux-gnu/libexample.so.1"]  # optional
 #       statement: libexample's fix needs bookworm 12.14; python slim lags
 #       expired_at: 2026-11-09
-vulnerabilities: []
+vulnerabilities:
+  - id: CVE-2026-124747
+    statement: >-
+      Operator, 2026-12-20. busybox wget FTP resume overflow, fixed in
+      1.37.0-r35, which Alpine v3.24 does not offer yet (r32 is newest). Neither
+      the web nor the proxy image runs busybox wget, let alone over FTP.
+    expired_at: 2027-01-19
+  - id: CVE-2026-38754
+    statement: >-
+      Operator, 2026-12-20. busybox ash ifsbreakup() overflow, fixed in
+      1.37.0-r33, which Alpine v3.24 does not offer yet (r32 is newest). In the
+      web and proxy images, sh runs only their own entrypoint scripts.
+    expired_at: 2027-01-19

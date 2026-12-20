@@ -838,7 +838,7 @@ Hybrid deployment, one branch per step under
   starts when it is back", the running bar leads with the machine, and the
   shell asks every 30 s while it is away. The DSN helper is
   `kernel.db.get_psycopg_dsn`.
-- **Caddy at the edge** (ADR 0053). `proxy/` builds Caddy 2.11.6 with
+- **Caddy at the edge** (ADR 0053). `proxy/` builds Caddy 2.11.9 with
   `caddy-ratelimit` (pinned by commit), non-root, read-only, no capabilities
   (the unprivileged-port sysctl opens 80/443). One origin for
   `SITE_HOSTNAME` (`<ip>.sslip.io` until there is a domain): `/api/*` to the
